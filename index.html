@@ -13,6 +13,7 @@
         body {
             background: #f2f2f2;
             display: flex;
+            flex-direction: column;
             justify-content: center;
             align-items: center;
             height: 100vh;
@@ -83,6 +84,21 @@
         .delete {
             background: #f44336;
         }
+
+        .map-container {
+            margin-top: 30px;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            width: 800px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 500px;
+            border-radius: 6px;
+        }
     </style>
 </head>
 
@@ -97,6 +113,13 @@
         </div>
 
         <ul id="todoList"></ul>
+    </div>
+    <div class="map-container">
+        <h2>Địa chỉ liên hệ</h2>
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3833.8233443899553!2d108.2203004746002!3d16.074654339293723!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x314218307d81c91d%3A0xbc7c14cab8a09c8!2zVHLGsOG7nW5nIMSQ4bqhaSBo4buNYyBEdXkgVMOibg!5e0!3m2!1svi!2s!4v1767940662763!5m2!1svi!2s"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
 
     <script>
